@@ -1,0 +1,10 @@
+gradio==4.44.0
+pandas
+langgraph
+langchain-openai
+langchain-core
+langchain-community
+huggingface_hub<1.0.0
+fastapi
+uvicorn
+finnhub-python
